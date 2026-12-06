@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PrepSheet Placement Prep</title>
+<meta name="description" content="Free placement preparation for every student: aptitude, reasoning, verbal, coding and HR interview practice, company-wise syllabus for TCS, Infosys, Wipro, Accenture, Capgemini and Cognizant, and timed mock tests. Works on any phone.">
+<meta name="theme-color" content="#c81e36">
+<meta property="og:title" content="PrepSheet: free placement prep for every student">
+<meta property="og:description" content="Practise aptitude, coding and interview questions, see what each company tests, and sit timed mocks. Free, no sign-up.">
+<meta property="og:type" content="website">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"PrepSheet","description":"Free placement preparation: aptitude, coding, company-wise syllabus and timed mock tests.","inLanguage":"en-IN","isAccessibleForFree":true}</script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#home" aria-label="PrepSheet home"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="#c81e36" stroke-width="3"/><circle cx="16" cy="16" r="8" fill="currentColor"/></svg>PrepSheet</a>
+  <div class="srch" role="search">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    <input id="q" type="search" placeholder="Search companies, topics, questions" aria-label="Search companies, topics and questions" role="combobox" aria-expanded="false" aria-controls="sres" aria-autocomplete="list" autocomplete="off">
+    <ul id="sres" role="listbox" aria-label="Search results" hidden></ul>
+  </div>
+  <nav class="links" id="links" aria-label="Main">
+    <a href="#home">Home</a><a href="#practice">Practice</a><a href="#companies">Companies</a><a href="#coding">Coding</a><a href="#progress">Progress</a><a class="ncta" href="#practice">Start free</a>
+  </nav>
+  <button class="tbtn" id="tsize" aria-label="Change text size">A+</button>
+  <button class="menu" id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+</div></header>
+
+<main id="content" tabindex="-1">
+
+<!-- HOME -->
+<div data-view="home">
+  <section class="lp-hero"><div class="wrap lp-hgrid">
+    <div class="lp-copy">
+      <a class="lp-pill" href="#companies"><span>New</span> Company-wise syllabus for 6 recruiters</a>
+      <h1>Crack your placement test with daily practice that explains itself</h1>
+      <p class="lp-sub">Aptitude, coding and interview prep in one place. Every answer comes with a worked explanation, every company with its syllabus and a timed mock. Free for every student.</p>
+      <div class="ctas"><a class="btn pri lg" href="#practice">Start practising free</a><a class="btn lg" href="#companies">Browse companies</a></div>
+      <ul class="lp-trust" id="trust"></ul>
+    </div>
+    <div class="lp-demo" aria-label="Try a question">
+      <div class="lp-win"><div class="lp-bar"><i></i><i></i><i></i><span>prepsheet · TCS practice</span></div>
+        <div class="lp-body" id="demo"></div>
+      </div>
+      <div class="lp-float f1"><b>Explanation</b> after every answer</div>
+      <div class="lp-float f2"><b>15:00</b> timed mocks</div>
+    </div>
+  </div></section>
+
+  <section class="strip" aria-label="Choose your company">
+    <div class="strip-head wrap"><h2>Pick your company</h2><span>Click a company to see its syllabus, pattern, questions and mock</span></div>
+    <div class="marq"><div class="mtrack" id="mtrack"></div></div>
+  </section>
+
+  <section class="band paths-band"><div class="wrap">
+    <h2 class="paths-title">Choose a learning path</h2>
+    <div class="paths">
+      <div class="path p-co"><h3>Companies</h3><p>Syllabus, reported test pattern, previous-year style questions and a timed mock for each recruiter.</p><div class="cochips" id="pathcos"></div><a class="pill" href="#companies">View all companies <span aria-hidden="true">↗</span></a></div>
+      <div class="path"><h3>Aptitude</h3><p>Quantitative, logical reasoning and verbal ability, from basics to test level.</p><div class="pmeta" id="pm-apt"></div><a class="pill" href="#quant">Prepare now <span aria-hidden="true">↗</span></a></div>
+      <div class="path"><h3>CS subjects</h3><p>DBMS, operating systems, computer networks, OOP and SQL for technical rounds.</p><div class="pmeta" id="pm-cs"></div><a class="pill" href="#cs">Prepare now <span aria-hidden="true">↗</span></a></div>
+      <div class="path"><h3>Programming</h3><p>Output prediction, complexity and data structures, plus coding problems with solutions.</p><div class="pmeta" id="pm-code"></div><a class="pill" href="#coding">Get started <span aria-hidden="true">↗</span></a><svg class="pdeco" viewBox="0 0 80 80" aria-hidden="true"><path d="M26 22 8 40l18 18M54 22l18 18-18 18M46 14 34 66" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <div class="path"><h3>Interview</h3><p>HR questions with answer structures, a four-week plan and how to talk about your projects.</p><div class="pmeta" id="pm-hr"></div><a class="pill" href="#interview">Get started <span aria-hidden="true">↗</span></a></div>
+    </div>
+  </div></section>
+
+  <section class="band sec"><div class="wrap">
+    <div class="lp-head"><h2>From zero to test-ready in three steps</h2></div>
+    <div class="steps">
+      <div><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18" fill="none" stroke="var(--red)" stroke-width="3"/><circle cx="24" cy="24" r="9" fill="var(--pencil)"/></svg><h3>Practise by topic</h3><p>Start with quant, reasoning and verbal. Read every explanation, even when you are right.</p></div>
+      <div><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="8" width="32" height="32" rx="6" fill="none" stroke="var(--red)" stroke-width="3"/><path d="M16 20h16M16 28h10" stroke="var(--pencil)" stroke-width="3" stroke-linecap="round"/></svg><h3>Focus on your company</h3><p>Open its syllabus and pattern, then solve its previous-year style questions.</p></div>
+      <div><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 38 L18 26 L26 31 L40 12" fill="none" stroke="var(--red)" stroke-width="3" stroke-linejoin="round"/><circle cx="40" cy="12" r="4" fill="var(--pencil)"/></svg><h3>Test and track</h3><p>Sit timed mocks and watch the Progress page point you at your weak spots.</p></div>
+    </div>
+  </div></section>
+
+  <section class="band sec lp-preview"><div class="wrap lp-pgrid">
+    <div><h2>See exactly where you stand</h2><p class="lead">The Progress dashboard turns every answer into a plan: which sections to revise, how your mock scores are trending, and how consistently you practise.</p><a class="btn pri" href="#progress">Open your dashboard</a></div>
+    <div class="lp-win"><div class="lp-bar"><i></i><i></i><i></i><span>prepsheet · progress (sample data)</span></div><div class="lp-body" id="pv"></div></div>
+  </div></section>
+
+  <section class="band sec"><div class="wrap lp-price">
+    <div><h2>Free. Not a trial.</h2><p class="lead">No card, no account, no locked chapters. Placement prep should not depend on what you can pay.</p></div>
+    <div class="plan-card"><div class="pp"><b>₹0</b><span>for every student, always</span></div>
+      <ul><li>All practice questions with explanations</li><li>Syllabus and analysis for 6 companies</li><li>Mixed and company-wise timed mocks</li><li>Coding problems with solutions</li><li>Progress dashboard, saved on your device</li><li>Works offline and on slow data</li></ul>
+      <a class="btn pri lg" href="#practice" style="width:100%">Start practising</a></div>
+  </div></section>
+
+  <section class="band sec"><div class="wrap lp-faq">
+    <h2>Questions</h2>
+    <div>
+      <details><summary>Are these real previous-year papers?</summary><p>No. Companies do not publish their papers. Company questions are written in the style of questions candidates report from previous drives, and topic questions are original. Every one has a worked explanation.</p></details>
+      <details><summary>Do I need to sign up?</summary><p>No. Open the site and start. Your answers and scores are saved in your own browser.</p></details>
+      <details><summary>Will my progress move to another phone?</summary><p>Not yet. Progress stays on the device you use, which also means nobody else can see it.</p></details>
+      <details><summary>How current are the test patterns?</summary><p>They are compiled from reports of 2025 and 2026 drives and shown as ranges where sources disagree. Your test invitation or placement cell is the final word.</p></details>
+      <details><summary>Can my college use it?</summary><p>Yes. Share the link with your students; it is free and needs no setup.</p></details>
+    </div>
+  </div></section>
+
+  <section class="lp-cta"><div class="wrap"><h2>Your next test is closer than you think</h2><p>Ten questions a day for four weeks covers most of what these tests ask.</p><a class="btn lg inv" href="#practice">Start practising free</a></div></section>
+</div>
+
+<!-- PRACTICE -->
+<div data-view="practice" hidden>
+  <section class="band pink" style="border-bottom:2px solid var(--line)"><div class="wrap">
+    <div class="phd"><div><h1>Practice</h1><p class="lead" style="margin:.5rem 0 0">Choose a topic or a company. Answer, read the explanation, move on.</p></div><div class="stats" id="stats"></div></div>
+    <div role="tablist" aria-label="Question sets" id="tabs"></div>
+  </div></section>
+  <section class="band sec" id="co-sec" hidden><div class="wrap" id="co"></div></section>
+  <section class="band" id="pq"><div class="wrap main">
+    <div class="qcard" id="qcard" aria-live="polite"></div>
+    <aside class="side" id="side" aria-label="Answer sheet"></aside>
+  </div></section>
+</div>
+
+<!-- COMPANIES -->
+<div data-view="companies" hidden>
+  <section class="band pink" style="border-bottom:2px solid var(--line)"><div class="wrap">
+    <h1>Companies</h1>
+    <p class="lead" style="margin:.6rem 0 1.4rem">Syllabus, reported test pattern, previous-year style questions and a mock for each recruiter.</p>
+    <div class="cards" id="cocards"></div>
+  </div></section>
+  <section class="band"><div class="wrap">
+    <h2>Previous-year analysis: what each company tests</h2>
+    <p class="lead">Compiled from candidate reports and prep-site write-ups of 2025 and 2026 drives. ●●● core in most drives, ●● often, ● some drives or tracks only.</p>
+    <div class="scroll"><table class="mx" id="matrix"></table></div>
+    <div class="finds">
+      <div><b>Study first:</b> grammar and reading, plus basic arithmetic. All six companies test them.</div>
+      <div><b>Pseudocode</b> is core for Infosys, Accenture and Capgemini. Trace loops by hand until it is automatic.</div>
+      <div><b>English beyond MCQs:</b> Wipro has an essay; Accenture and Cognizant run spoken-English rounds.</div>
+      <div><b>Odd ones out:</b> Accenture asks MS Office and cloud basics; Capgemini uses games; Cognizant uses debugging (Automata Fix).</div>
+    </div>
+  </div></section>
+</div>
+
+<!-- MOCK -->
+<div data-view="mock" hidden>
+  <section class="band"><div class="wrap mock">
+    <div><h1>Mock tests</h1><p class="lead" style="margin:.6rem 0 1.2rem">A mixed mock, or one per company built from its previous-year style questions plus its usual topics. No hints until you submit.</p><div id="mockpick"></div><div id="mockside"></div></div>
+    <div id="mockmain"></div>
+  </div></section>
+</div>
+
+<!-- CODING -->
+<div data-view="coding" hidden>
+  <section class="band"><div class="wrap">
+    <h1>Coding round</h1>
+    <p class="lead" style="margin:.6rem 0 1.4rem">Problems that come up again and again in online coding tests and technical interviews. Try each on paper first, then open the solution.</p>
+    <div class="cards" id="probs"></div>
+    <h2 style="margin-top:2.5rem">Company-style problems</h2>
+    <p class="lead">One problem in the style each company is reported to ask.</p>
+    <div class="cards" id="coprobs"></div>
+  </div></section>
+</div>
+
+<!-- PROGRESS -->
+<div data-view="progress" hidden>
+  <section class="band pink" style="border-bottom:2px solid var(--line)"><div class="wrap">
+    <h1 id="pghead">Your progress</h1>
+    <p class="lead" id="pgsub" style="margin:.6rem 0 1.4rem"></p>
+    <div class="kpis" id="kpis"></div>
+  </div></section>
+  <section class="band"><div class="wrap pgrid">
+    <div><h2>Accuracy by section</h2><p class="lead">Dark bar: correct. Light bar: attempted. Sections under 60% after 3 or more answers are marked to revise.</p><div id="secrows"></div></div>
+    <div>
+      <h2>Mock test scores</h2><p class="lead" id="mocklead">Score as a percentage, oldest to newest.</p>
+      <div class="fig" id="mfig"><svg id="mchart" role="img" aria-label="Mock test scores over time"></svg></div>
+      <h2 style="margin-top:2rem">Practice days</h2><p class="lead">Last 28 days. Each bubble is a day; darker means more questions answered.</p>
+      <div class="days" id="days"></div>
+    </div>
+  </div></section>
+  <section class="band sec pink"><div class="wrap">
+    <h2>What to do next</h2>
+    <div class="cards" id="todo"></div>
+    <p class="note" style="margin-top:1.4rem">Progress is stored only in this browser. <button class="btn" id="reset2" style="min-height:40px;font-size:.9rem;margin-left:4px">Reset my progress</button></p>
+  </div></section>
+</div>
+
+<!-- INTERVIEW -->
+<div data-view="interview" hidden>
+  <section class="band"><div class="wrap">
+    <h1>HR interview</h1>
+    <p class="lead" style="margin:.6rem 0 1.4rem">Read the question, say your answer out loud, then compare with the structure.</p>
+    <div class="cards" id="hr"></div>
+  </div></section>
+  <section class="band sec pink"><div class="wrap">
+    <h2>A four-week plan</h2>
+    <p class="lead">Typical campus process: online test, then a technical interview, then HR.</p>
+    <div class="plan">
+      <div><h3>Week 1: Quant basics</h3><ul><li>Percentages, profit and loss, SI and CI</li><li>Time and work, speed and distance</li><li>20 timed questions a day</li></ul></div>
+      <div><h3>Week 2: Reasoning and verbal</h3><ul><li>Series, coding-decoding, blood relations</li><li>Syllogisms, directions, clocks, calendars</li><li>Grammar errors, vocabulary, reading</li></ul></div>
+      <div><h3>Week 3: Coding</h3><ul><li>Arrays, strings, hashing, two pointers</li><li>Recursion, sorting, stacks and queues</li><li>Two problems a day in one language</li></ul></div>
+      <div><h3>Week 4: Company focus</h3><ul><li>Your target company's syllabus and mock</li><li>DBMS, OS, networks, OOP revision</li><li>Explain your projects in two minutes</li></ul></div>
+    </div>
+  </div></section>
+</div>
+
+<!-- ABOUT -->
+<div data-view="about" hidden>
+  <section class="band"><div class="wrap prose">
+    <h1>About PrepSheet</h1>
+    <p>PrepSheet is a free placement preparation site for engineering and degree students. It covers the online assessment, the technical interview and the HR round, and it is designed to work for anyone with a phone and a browser.</p>
+    <h2 style="margin-top:2rem">How the questions are written</h2>
+    <p>Topic questions are original. Company questions are written in the style of questions candidates report from previous drives; they are not copies of actual papers, which companies do not publish. Every answer has a worked explanation.</p>
+    <h2 style="margin-top:2rem">How test patterns were compiled</h2>
+    <p>From candidate reports and prep-site write-ups of 2025 and 2026 drives. Sources often disagree, so the site shows ranges and marks figures as reported. Your test invitation or placement cell is the final word.</p>
+    <ul>
+      <li><a href="https://www.faceprep.in/article/tcs-exam-pattern/">FACE Prep: TCS NQT pattern</a></li>
+      <li><a href="https://prepinsta.com/infosys-syllabus/">PrepInsta: Infosys syllabus</a></li>
+      <li><a href="https://jobrise.io/en/blog/wipro-elite-nlth-2026-pattern/">Jobrise: Wipro Elite NLTH</a></li>
+      <li><a href="https://www.guvi.in/blog/accenture-selection-process/">GUVI: Accenture selection process</a></li>
+      <li><a href="https://www.hackingthecaseinterview.com/pages/capgemini-online-assessment">Hacking the Case Interview: Capgemini</a></li>
+      <li><a href="https://www.placementpreparation.io/cognizant-genc/syllabus-and-test-pattern/">placementpreparation.io: Cognizant GenC</a></li>
+    </ul>
+    <h2 style="margin-top:2rem">Privacy</h2>
+    <p>There are no accounts, cookies or analytics. Your answers and mock scores are stored only in your own browser and never leave your device. <button class="btn" id="reset" style="min-height:40px;font-size:.9rem;margin-left:4px">Reset my progress</button></p>
+  </div></section>
+</div>
+</main>
+
+<footer><div class="wrap fgrid">
+  <div><h3>PrepSheet</h3><p>Free placement prep for every student. Patterns change each year; confirm details with your invitation or placement cell.</p></div>
+  <div><h3>Practise</h3><ul><li><a href="#practice">Topic practice</a></li><li><a href="#mock">Mock tests</a></li><li><a href="#coding">Coding round</a></li><li><a href="#interview">HR interview</a></li><li><a href="#progress">My progress</a></li><li><a href="#about">About and privacy</a></li></ul></div>
+  <div><h3>Companies</h3><ul id="fcos"></ul></div>
+</div></footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
